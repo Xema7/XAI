@@ -1,0 +1,16 @@
+# Core dependencies
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+jupyter
+notebook
+
+# For dashboards / plotting
+plotly
+dash
+
+# Utility / misc
+requests
+tqdm
